@@ -1,5 +1,7 @@
-Private Sub CopyDirectory(ByVal sourcePath As String, ByVal destPath As String)
-        Dim file__1 As String = ""
+     Private Sub CopyDirectory(ByVal sourcePath As String, ByVal destPath As String)
+        
+
+     Dim file__1 As String = ""
 
         Try
             'check to make sure destination location exists.  If it does not then create it
